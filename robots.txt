@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuqiang-guquan-zhuanrang.pages.dev/sitemap.xml
